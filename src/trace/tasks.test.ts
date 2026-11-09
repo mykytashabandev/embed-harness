@@ -4,24 +4,35 @@ import { fcp, mainThread, mainThreadTasks, timeOrigin, type TraceEvent } from '.
 const MAIN = { pid: 100, tid: 1 };
 const OTHER_THREAD = { pid: 100, tid: 2 };
 const BLANK_RENDERER = { pid: 200, tid: 1 };
+const IFRAME_RENDERER = { pid: 300, tid: 1 }; // cross-origin iframe, own process (OOPIF)
 const ORIGIN = 1_000_000; // µs
 
-const nav = (ts: number, url: string, thread = MAIN): TraceEvent => ({
+// Main frame is 'F'. Emitted once at Tracing.start, before any navigation.
+const tracingStarted = (): TraceEvent => ({
+  cat: 'disabled-by-default-devtools.timeline',
+  name: 'TracingStartedInBrowser',
+  ph: 'I',
+  ts: ORIGIN - 10_000,
+  ...BLANK_RENDERER,
+  args: { data: { frames: [{ frame: 'F', isInPrimaryMainFrame: true }] } },
+});
+
+const nav = (ts: number, url: string, thread = MAIN, frame = 'F'): TraceEvent => ({
   cat: 'blink.user_timing',
   name: 'navigationStart',
   ph: 'R',
   ts,
   ...thread,
-  args: { frame: 'F', data: { documentLoaderURL: url } },
+  args: { frame, data: { documentLoaderURL: url } },
 });
 
-const paint = (ts: number): TraceEvent => ({
+const paint = (ts: number, thread = MAIN, frame = 'F'): TraceEvent => ({
   cat: 'loading,rail,devtools.timeline',
   name: 'firstContentfulPaint',
   ph: 'R',
   ts,
-  ...MAIN,
-  args: { frame: 'F' },
+  ...thread,
+  args: { frame },
 });
 
 const run = (ts: number, dur: number, thread = MAIN): TraceEvent => ({
@@ -34,7 +45,18 @@ const run = (ts: number, dur: number, thread = MAIN): TraceEvent => ({
 });
 
 // about:blank navigation on another renderer, then the real one on MAIN.
-const base = (): TraceEvent[] => [nav(ORIGIN - 5000, '', BLANK_RENDERER), nav(ORIGIN, 'http://x/')];
+const base = (): TraceEvent[] => [
+  tracingStarted(),
+  nav(ORIGIN - 5000, '', BLANK_RENDERER),
+  nav(ORIGIN, 'http://x/'),
+];
+
+// What a subject like Stripe adds: a cross-origin iframe navigating later, in its own process.
+const withIframe = (): TraceEvent[] => [
+  ...base(),
+  nav(ORIGIN + 400_000, '', IFRAME_RENDERER, 'I'),
+  nav(ORIGIN + 400_100, 'https://m.stripe.network/inner.html', IFRAME_RENDERER, 'I'),
+];
 
 describe('mainThread', () => {
   test('uses the pid/tid of the last navigationStart with a URL', () => {
@@ -42,7 +64,15 @@ describe('mainThread', () => {
   });
 
   test('throws without a navigation', () => {
-    expect(() => mainThread([run(ORIGIN, 10)])).toThrow(/navigationStart/);
+    expect(() => mainThread([tracingStarted(), run(ORIGIN, 10)])).toThrow(/navigationStart/);
+  });
+
+  test('throws when tracing started after goto (no TracingStartedInBrowser)', () => {
+    expect(() => mainThread([nav(ORIGIN, 'http://x/')])).toThrow(/TracingStartedInBrowser/);
+  });
+
+  test('ignores a later iframe navigation in another process', () => {
+    expect(mainThread(withIframe())).toEqual(MAIN);
   });
 });
 
@@ -52,8 +82,16 @@ describe('timeOrigin', () => {
   });
 
   test('ignores the about:blank navigation even when it comes last', () => {
-    const events = [nav(ORIGIN, 'http://x/'), nav(ORIGIN + 100, '', BLANK_RENDERER)];
+    const events = [
+      tracingStarted(),
+      nav(ORIGIN, 'http://x/'),
+      nav(ORIGIN + 100, '', BLANK_RENDERER),
+    ];
     expect(timeOrigin(events)).toBe(ORIGIN);
+  });
+
+  test('is the main frame navigation, not a later iframe one', () => {
+    expect(timeOrigin(withIframe())).toBe(ORIGIN);
   });
 });
 
@@ -64,6 +102,15 @@ describe('fcp', () => {
 
   test('is null when missing', () => {
     expect(fcp(base())).toBeNull();
+  });
+
+  test("uses the main frame's paint, not an iframe's", () => {
+    const events = [
+      ...withIframe(),
+      paint(ORIGIN + 20_000, IFRAME_RENDERER, 'I'),
+      paint(ORIGIN + 50_000),
+    ];
+    expect(fcp(events)).toBe(50);
   });
 });
 

@@ -19,7 +19,10 @@ export interface TraceEvent {
   tid: number;
   args?: {
     frame?: string;
-    data?: { documentLoaderURL?: string };
+    data?: {
+      documentLoaderURL?: string;
+      frames?: { frame: string; parent?: string; isInPrimaryMainFrame?: boolean }[];
+    };
   };
 }
 
@@ -30,9 +33,18 @@ export interface Task {
   duration: number;
 }
 
+const mainFrame = (events: TraceEvent[]): string => {
+  const started = events.find((e) => e.name === 'TracingStartedInBrowser');
+  const frame = started?.args?.data?.frames?.find((f) => f.isInPrimaryMainFrame || !f.parent);
+  if (!frame) throw new Error('Trace has no TracingStartedInBrowser; start tracing before goto');
+  return frame.frame;
+};
+
 const navigation = (events: TraceEvent[]): TraceEvent => {
+  const frame = mainFrame(events);
   const nav = events.findLast(
-    (e) => e.name === 'navigationStart' && e.args?.data?.documentLoaderURL,
+    (e) =>
+      e.name === 'navigationStart' && e.args?.data?.documentLoaderURL && e.args.frame === frame,
   );
   if (!nav) throw new Error('Trace has no navigationStart; start tracing before goto');
   return nav;
@@ -46,7 +58,8 @@ export const mainThread = (events: TraceEvent[]): { pid: number; tid: number } =
 export const timeOrigin = (events: TraceEvent[]): number => navigation(events).ts;
 
 export const fcp = (events: TraceEvent[]): number | null => {
-  const fcpEvent = events.find((e) => e.name === 'firstContentfulPaint');
+  const frame = mainFrame(events);
+  const fcpEvent = events.find((e) => e.name === 'firstContentfulPaint' && e.args?.frame === frame);
 
   if (!fcpEvent) {
     return null;
