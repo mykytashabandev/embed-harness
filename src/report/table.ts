@@ -1,4 +1,5 @@
 import type { Measurement } from '../runs/measure.ts';
+import type { Comparison, Metric, MetricRow, OriginRow, Summary } from '../runs/repeat.ts';
 
 // Decimal kB with one decimal, the DevTools convention (not KiB).
 export const formatKb = (bytes: number): string => `${(bytes / 1000).toFixed(1)} kB`;
@@ -6,8 +7,11 @@ export const formatKb = (bytes: number): string => `${(bytes / 1000).toFixed(1)}
 const ms = (v: number | null) => (v === null ? '-' : `${Math.round(v)} ms`);
 
 // Delta always carries a sign so a zero reads as "+0", not as a missing value.
-const signed = (v: number, format: (n: number) => string) =>
-  `${v < 0 ? '-' : '+'}${format(Math.abs(v))}`;
+// A value that rounds to zero is "+0", never "-0".
+const signed = (v: number, format: (n: number) => string) => {
+  const body = format(Math.abs(v));
+  return `${v < 0 && /[1-9]/.test(body) ? '-' : '+'}${body}`;
+};
 
 const deltaMs = (a: number | null, b: number | null) =>
   a === null || b === null ? '-' : signed(b - a, (n) => `${Math.round(n)} ms`);
@@ -97,4 +101,80 @@ export const renderTable = (baseline: Measurement, subject: Measurement): string
     originRows(baseline, subject),
   );
   return `${metrics}\n\n${origins}`;
+};
+
+// One formatter per metric, shared by cells, deltas and noise.
+const FORMAT: Record<Metric, (n: number) => string> = {
+  LCP: (n) => `${Math.round(n)} ms`,
+  CLS: (n) => n.toFixed(3),
+  FCP: (n) => `${Math.round(n)} ms`,
+  TBT: (n) => `${Math.round(n)} ms`,
+  'Long tasks': (n) => String(Math.round(n * 10) / 10),
+  Requests: (n) => String(Math.round(n * 10) / 10),
+  Bytes: formatKb,
+};
+
+const valid = (n: number) => !Number.isNaN(n);
+
+const summaryCell = (s: Summary, format: (n: number) => string, runs: number) => {
+  if (!valid(s.median)) return '-';
+  return runs > 1 ? `${format(s.median)} (p75 ${format(s.p75)})` : format(s.median);
+};
+
+const comparisonRow = (r: MetricRow, runs: number): Row & { noise: string } => {
+  const format = FORMAT[r.metric];
+  const known = valid(r.delta);
+  const marker = runs > 1 && known && r.withinNoise ? '~ ' : '  ';
+  return {
+    metric: r.metric,
+    baseline: summaryCell(r.baseline, format, runs),
+    subject: summaryCell(r.subject, format, runs),
+    delta: known ? `${marker}${signed(r.delta, format)}` : '-',
+    noise: runs > 1 && valid(r.noise) ? `±${format(r.noise)}` : '-',
+  };
+};
+
+const originCell = (stat: OriginRow['baseline']) =>
+  stat
+    ? `${String(Math.round(stat.requests * 10) / 10).padStart(3)} req  ${formatKb(stat.bytes)}`
+    : '-';
+
+// Same padding rule as `layout`, any number of columns.
+const columns = (rows: string[][]): string => {
+  const width = rows[0]!.map((_, i) => Math.max(...rows.map((r) => r[i]!.length)));
+  return rows
+    .map((r) =>
+      r
+        .map((c, i) => c.padEnd(width[i]!))
+        .join('   ')
+        .trimEnd(),
+    )
+    .join('\n');
+};
+
+// Median (p75) per side, delta of medians, noise = the larger interquartile range.
+export const renderComparison = (c: Comparison): string => {
+  const rows = c.metrics.map((r) => comparisonRow(r, c.runs));
+  const metrics = columns([
+    ['Metric', 'Baseline', 'Subject', 'Delta', 'Noise'],
+    ...rows.map((r) => [r.metric, r.baseline, r.subject, r.delta, r.noise]),
+  ]);
+
+  const notes =
+    c.runs > 1
+      ? c.metrics
+          .filter((r) => valid(r.delta) && r.withinNoise)
+          .map(
+            (r) =>
+              `~ ${r.metric} delta ${signed(r.delta, FORMAT[r.metric])} is within run-to-run spread (±${FORMAT[r.metric](r.noise)})`,
+          )
+      : ['Noise: n/a (1 run)'];
+
+  const origins = columns([
+    ['Origin', 'Baseline', 'Subject'],
+    ...c.origins.map((o) => [o.origin, originCell(o.baseline), originCell(o.subject)]),
+  ]);
+
+  const parts = [metrics, notes.join('\n'), origins].filter((p) => p.length > 0);
+  return parts.join('\n\n');
 };

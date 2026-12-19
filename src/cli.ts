@@ -1,14 +1,17 @@
+import fs from 'node:fs';
 import { parseArgs } from 'node:util';
 import { startFixtureServer } from './fixtures/server.ts';
 import type { Rect } from './browser/observers.ts';
 import { injectScript, type Position } from './browser/inject.ts';
 import { measureOnce, type Measurement } from './runs/measure.ts';
-import { formatKb, renderTable } from './report/table.ts';
+import { compare, repeat } from './runs/repeat.ts';
+import { formatKb, renderComparison } from './report/table.ts';
 
 const options = {
   host: { type: 'string' },
   script: { type: 'string' },
   position: { type: 'string', default: 'head-async' },
+  runs: { type: 'string', default: '1' },
 } as const;
 
 const POSITIONS: Position[] = ['head-sync', 'head-async', 'body-end'];
@@ -19,7 +22,7 @@ const action = positionals[0];
 
 const usage: () => never = () => {
   console.error(
-    'usage: (measure | serve) --host <name> [--script <url>] [--position head-sync|head-async|body-end]',
+    'usage: (measure | serve) --host <name> [--script <url>] [--position head-sync|head-async|body-end] [--runs <n>]',
   );
   process.exit(1);
 };
@@ -32,6 +35,8 @@ if (action !== 'measure' && action !== 'serve') usage();
 if (!host) usage();
 if (!isPosition(position)) usage();
 if (script !== undefined && !URL.canParse(script)) usage();
+const runs = Number(values.runs);
+if (!Number.isInteger(runs) || runs < 1) usage();
 
 // The subject script, or null for a baseline-only run.
 const subject = script ? { src: script, position } : null;
@@ -81,16 +86,44 @@ const printOne = (m: Measurement) => {
   console.log(`Trace       ${m.trace.events} events -> ${m.trace.file}`);
 };
 
-const baseline = await measureOnce({ host });
-
+// Without a subject: one load, no warm-up. A smoke test, not a comparison.
 if (!subject) {
-  printOne(baseline);
-} else {
-  const measured = await measureOnce({ host, subject });
-  console.log(`Fixture     ${host}`);
-  console.log(`Subject     ${subject.src}  (${subject.position})`);
-  console.log();
-  console.log(renderTable(baseline, measured));
-  console.log();
-  console.log(`Traces      ${baseline.trace.file}, ${measured.trace.file}`);
+  printOne(await measureOnce({ host }));
+  process.exit(0);
 }
+
+// Every subject run goes through `repeat`, even --runs 1, so the warm-up absorbs the cold launch.
+const total = runs;
+const series = await repeat({
+  host,
+  subject,
+  runs,
+  onLoad: (label, index, m) => {
+    console.error(
+      `[${index}/${total}] ${label.padEnd(9)} LCP ${ms(m.vitals.lcp)}  TBT ${ms(m.tbt)}  ${formatKb(m.network.totals.bytes)}`,
+    );
+  },
+});
+const comparison = compare(series);
+
+const outFile = `out/runs-${host}.json`;
+fs.mkdirSync('out', { recursive: true });
+fs.writeFileSync(
+  outFile,
+  JSON.stringify(
+    { host, subject, runs, date: new Date().toISOString(), series, comparison },
+    null,
+    2,
+  ),
+);
+
+console.log(`Fixture     ${host}`);
+console.log(`Subject     ${subject.src}  (${subject.position})`);
+console.log(`Runs        ${runs} pairs, alternating, after 1 warm-up load`);
+console.log();
+console.log(renderComparison(comparison));
+console.log();
+console.log(`Results     ${outFile}`);
+console.log(
+  `Traces      last load only: ${series.baseline.at(-1)!.trace.file}, ${series.subject.at(-1)!.trace.file}`,
+);
