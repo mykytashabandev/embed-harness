@@ -1,0 +1,30 @@
+Fixture     shop
+Subject     youtube: https://www.youtube.com/embed/jNQXAC9IVRw  (body-end)
+Runs        7 pairs, alternating, after 1 warm-up load, CPU 4x slower
+
+Metric       Baseline                  Subject                     Delta          Noise
+LCP          184 ms (p75 188 ms)       200 ms (p75 204 ms)         ~ +16 ms       ±16 ms
+CLS          0.000 (p75 0.000)         0.000 (p75 0.000)           ~ +0.000       ±0.000
+FCP          182 ms (p75 185 ms)       198 ms (p75 201 ms)           +15 ms       ±14 ms
+TBT          0 ms (p75 0 ms)           0 ms (p75 0 ms)             ~ +0 ms        ±0 ms
+Long tasks   1 (p75 1)                 1 (p75 1)                   ~ +0           ±0
+Requests     20 (p75 20)               36 (p75 36)                   +16          ±0
+Bytes        912.0 kB (p75 912.0 kB)   2199.0 kB (p75 2199.1 kB)     +1286.9 kB   ±0.3 kB
+
+~ LCP delta +16 ms is within run-to-run spread (±16 ms)
+~ CLS delta +0.000 is within run-to-run spread (±0.000)
+~ TBT delta +0 ms is within run-to-run spread (±0 ms)
+~ Long tasks delta +0 is within run-to-run spread (±0)
+
+Origin                                Baseline            Subject
+https://www.youtube.com               -                     8 req  1204.6 kB
+http://localhost:4100                  20 req  912.0 kB    20 req  912.3 kB
+https://fonts.gstatic.com             -                     1 req  34.7 kB
+https://www.google.com                -                     1 req  25.0 kB
+https://i.ytimg.com                   -                     1 req  21.4 kB
+https://static.doubleclick.net        -                     1 req  0.5 kB
+https://jnn-pa.googleapis.com         -                     2 req  0.3 kB
+https://googleads.g.doubleclick.net   -                     2 req  0.2 kB
+
+Results     out/runs-shop-youtube-body-end-cpu4.json
+Traces      last load only: out/trace-shop-baseline.json, out/trace-shop-subject.json

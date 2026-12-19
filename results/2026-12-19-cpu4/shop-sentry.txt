@@ -1,0 +1,22 @@
+Fixture     shop
+Subject     sentry: https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js  (head-sync)
+Runs        7 pairs, alternating, after 1 warm-up load, CPU 4x slower
+
+Metric       Baseline                  Subject                   Delta        Noise
+LCP          180 ms (p75 188 ms)       260 ms (p75 268 ms)         +80 ms     ±16 ms
+CLS          0.000 (p75 0.000)         0.000 (p75 0.000)         ~ +0.000     ±0.000
+FCP          180 ms (p75 186 ms)       258 ms (p75 267 ms)         +78 ms     ±18 ms
+TBT          0 ms (p75 0 ms)           31 ms (p75 40 ms)           +31 ms     ±13 ms
+Long tasks   1 (p75 1)                 2 (p75 2)                   +1         ±0
+Requests     20 (p75 20)               22 (p75 22)                 +2         ±0
+Bytes        912.0 kB (p75 912.0 kB)   968.4 kB (p75 968.4 kB)     +56.4 kB   ±0.0 kB
+
+~ CLS delta +0.000 is within run-to-run spread (±0.000)
+
+Origin                           Baseline            Subject
+http://localhost:4100             20 req  912.0 kB    20 req  912.3 kB
+https://browser.sentry-cdn.com   -                     1 req  55.7 kB
+https://o0.ingest.sentry.io      -                     1 req  0.5 kB
+
+Results     out/runs-shop-sentry-head-sync-cpu4.json
+Traces      last load only: out/trace-shop-baseline.json, out/trace-shop-subject.json

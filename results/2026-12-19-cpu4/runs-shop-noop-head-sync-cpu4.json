@@ -1,0 +1,4500 @@
+{
+  "host": "shop",
+  "subject": {
+    "src": "http://localhost:4100/noop.js",
+    "position": "head-sync"
+  },
+  "runs": 7,
+  "cpu": 4,
+  "date": "2026-12-19T17:49:44.375Z",
+  "series": {
+    "baseline": [
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 196,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 105
+        },
+        "fcp": 194.984,
+        "tbt": 0,
+        "tasks": {
+          "count": 507,
+          "long": 1,
+          "longMs": 105.939
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 18.047000048682094,
+              "end": 21.703000005800277
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 18.091000034473836,
+              "end": 22.38100004615262
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 18.15100002568215,
+              "end": 22.569000022485852
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 18.19700002670288,
+              "end": 22.622000018600374
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 17.392000008840114,
+              "end": 21.81400003610179
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 18.999000021722168,
+              "end": 44.96800003107637
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 19.03399999719113,
+              "end": 45.015000039711595
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 19.060000020544976,
+              "end": 46.58900003414601
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 19.10400000633672,
+              "end": 46.78299999795854
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 19.131000037305057,
+              "end": 47.747000004164875
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 19.15700000245124,
+              "end": 48.21700003230944
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 19.188000005669892,
+              "end": 49.68900000676513
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 19.945000007282943,
+              "end": 49.84400002285838
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 19.976000010501593,
+              "end": 50.91500002890825
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 20.42100002290681,
+              "end": 50.95500004244968
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.9100000499747694
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 20.81200003158301,
+              "end": 54.26699999952689
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 20.91900003142655,
+              "end": 55.62200001440942
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 20.951000042259693,
+              "end": 55.561000015586615
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 20.880000025499612,
+              "end": 55.66800001543015
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18535,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 192,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 103
+        },
+        "fcp": 188.254,
+        "tbt": 0,
+        "tasks": {
+          "count": 502,
+          "long": 1,
+          "longMs": 103.95
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 14.263000048231333,
+              "end": 18.08600005460903
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 14.306000026408583,
+              "end": 18.444000044837594
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.076000010594726,
+              "end": 18.99700000649318
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.429000020958483,
+              "end": 19.12000001175329
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 14.084000024013221,
+              "end": 17.810000048484653
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.469000034499913,
+              "end": 38.76600001240149
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 15.498000022489578,
+              "end": 38.81800000090152
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 15.530000033322722,
+              "end": 40.12900002999231
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 15.635000017937273,
+              "end": 40.30300001613796
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 16.367000003810972,
+              "end": 41.16100003011525
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 16.398000007029623,
+              "end": 41.671000013593584
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 16.656000050716102,
+              "end": 42.619000014383346
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 16.776000033132732,
+              "end": 42.72200004197657
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 16.801999998278916,
+              "end": 43.391000013798475
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 16.830000036861748,
+              "end": 44.14100002031773
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.8550000526011,
+              "end": 44.277000008150935
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 16.88300003297627,
+              "end": 45.06200004834682
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.91100001335144,
+              "end": 45.28400005074218
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 17.472000035922974,
+              "end": 46.20400001294911
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.6820000018924475
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18451,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 168,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 90
+        },
+        "fcp": 165.977,
+        "tbt": 0,
+        "tasks": {
+          "count": 506,
+          "long": 1,
+          "longMs": 90.493
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 12.491000001318753,
+              "end": 16.156000026967376
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 12.539000017568469,
+              "end": 16.73299999674782
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 12.618000037036836,
+              "end": 16.816000046674162
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 13.422999996691942,
+              "end": 16.872000007424504
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 11.491000012028962,
+              "end": 16.285000019706786
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 13.585000007878989,
+              "end": 32.845000037923455
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 13.623000006191432,
+              "end": 33.64999999757856
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 13.651000044774264,
+              "end": 33.955999999307096
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 14.12700000219047,
+              "end": 34.60600000107661
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 14.151000010315329,
+              "end": 34.706000005826354
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 14.469999994616956,
+              "end": 35.52400000626221
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 14.1789999906905,
+              "end": 35.61600000830367
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 14.499999990221113,
+              "end": 36.431999993510544
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 14.522999990731478,
+              "end": 37.14800003217533
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 14.549000014085323,
+              "end": 37.34999999869615
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 14.578000002074987,
+              "end": 38.17600000184029
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 14.607999997679144,
+              "end": 38.31999999238178
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 14.633000013418496,
+              "end": 39.53800001181662
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 14.65299999108538,
+              "end": 39.871999993920326
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.723000023048371
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18166,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 168,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 92
+        },
+        "fcp": 167.455,
+        "tbt": 0,
+        "tasks": {
+          "count": 512,
+          "long": 1,
+          "longMs": 92.081
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 12.815000023692846,
+              "end": 16.48900000145659
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 12.868000019807369,
+              "end": 16.89500000793487
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 13.649000029545277,
+              "end": 17.01599999796599
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 13.869000016711652,
+              "end": 17.124000005424023
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 12.336999992839992,
+              "end": 16.247000021394342
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 14.25000000745058,
+              "end": 34.746000019367784
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 13.907000015024096,
+              "end": 34.69900001073256
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 14.274000015575439,
+              "end": 35.93600000021979
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 14.321000024210662,
+              "end": 36.00399999413639
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 14.350000012200326,
+              "end": 36.94399999221787
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 14.36999998986721,
+              "end": 36.995000031311065
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 14.395000005606562,
+              "end": 37.73400001227856
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 14.42500000121072,
+              "end": 38.38799998629838
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 15.048999979626387,
+              "end": 38.63700001966208
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 15.073999995365739,
+              "end": 39.35899998759851
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 15.10200003394857,
+              "end": 39.5410000346601
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 15.126999991480261,
+              "end": 40.30400002375245
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 15.148999984376132,
+              "end": 40.57100001955405
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 15.170999977272004,
+              "end": 41.27600003266707
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.580999989528209
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18498,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 188,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 102
+        },
+        "fcp": 184.331,
+        "tbt": 0,
+        "tasks": {
+          "count": 499,
+          "long": 1,
+          "longMs": 102.044
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 13.657999981660396,
+              "end": 17.577999969944358
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 13.707000005524606,
+              "end": 17.856999998912215
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 14.344999974127859,
+              "end": 17.996000009588897
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 14.380000007804483,
+              "end": 18.114999984391034
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.1180000025779,
+              "end": 17.39100000122562
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 14.414999983273447,
+              "end": 36.481000017374754
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 14.443000021856278,
+              "end": 36.94800002267584
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 14.466999971773475,
+              "end": 37.88600000552833
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 15.137000009417534,
+              "end": 38.1809999817051
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 15.162999974563718,
+              "end": 39.40499998861924
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 15.192000020761043,
+              "end": 39.85800000373274
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 15.215000021271408,
+              "end": 40.23500002222136
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 15.776999993249774,
+              "end": 41.096000000834465
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 15.90499997837469,
+              "end": 41.14599997410551
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 15.936999989207834,
+              "end": 41.939000017009676
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 15.963000012561679,
+              "end": 42.17699996661395
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 15.992000000551343,
+              "end": 42.91899997042492
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.025999968405813,
+              "end": 43.16599998855963
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 16.559000010602176,
+              "end": 43.873999966308475
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.5450000064447522
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18345,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 184,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 101
+        },
+        "fcp": 183.225,
+        "tbt": 0,
+        "tasks": {
+          "count": 506,
+          "long": 1,
+          "longMs": 101.511
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 14.534000016283244,
+              "end": 18.303000018931925
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 14.787000021897256,
+              "end": 18.841999990399927
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.026999986730516,
+              "end": 18.733999982941896
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.444000018760562,
+              "end": 18.958000000566244
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.896999997086823,
+              "end": 17.954999988432974
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 15.544000023510307,
+              "end": 37.681000016164035
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.498000022489578,
+              "end": 37.6360000227578
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 15.574999968521297,
+              "end": 39.201000006869435
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 16.0899999900721,
+              "end": 39.41500000655651
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 16.27999998163432,
+              "end": 40.31399998348206
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 16.30800002021715,
+              "end": 40.360999992117286
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 16.337000008206815,
+              "end": 41.22900002403185
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 16.686999995727092,
+              "end": 41.56300000613555
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 16.712000011466444,
+              "end": 41.99399997014552
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 16.73899998422712,
+              "end": 42.37199999624863
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.76600001519546,
+              "end": 43.10000000987202
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 16.800999990664423,
+              "end": 43.38400001870468
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.827000014018267,
+              "end": 44.41600001882762
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 16.847999999299645,
+              "end": 44.3739999900572
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.7259999876841903
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18493,
+          "file": "out/trace-shop-baseline.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": null,
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 200,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 99
+        },
+        "fcp": 199.92,
+        "tbt": 0,
+        "tasks": {
+          "count": 514,
+          "long": 1,
+          "longMs": 99.153
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 15.06200002040714,
+              "end": 18.779000034555793
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 15.110999986063689,
+              "end": 19.323999993503094
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.17299999250099,
+              "end": 19.558000029064715
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.86200000019744,
+              "end": 19.60599998710677
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.894000032451004,
+              "end": 19.038000027649105
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.893000003416091,
+              "end": 38.34100003587082
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 15.925000014249235,
+              "end": 38.819000008516014
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 15.949000022374094,
+              "end": 39.579000032972544
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 16.37900003697723,
+              "end": 39.921000017784536
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 16.40600000973791,
+              "end": 40.64100002869964
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 16.43399999011308,
+              "end": 40.776000008918345
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 16.461000021081418,
+              "end": 41.483000037260354
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 16.88900002045557,
+              "end": 41.78400000091642
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 16.912000020965934,
+              "end": 42.557000007946044
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 16.943000024184585,
+              "end": 42.59600001387298
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.968000039923936,
+              "end": 43.5179999913089
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 17.355000018142164,
+              "end": 43.66100003244355
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 17.380000033881515,
+              "end": 44.77000003680587
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 17.401000019162893,
+              "end": 44.947999995201826
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9068,
+              "failed": false,
+              "start": 0,
+              "end": 1.4480000245384872
+            }
+          ],
+          "totals": {
+            "requests": 20,
+            "bytes": 912023
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 20,
+              "bytes": 912023
+            }
+          ]
+        },
+        "trace": {
+          "events": 18833,
+          "file": "out/trace-shop-baseline.json"
+        }
+      }
+    ],
+    "subject": [
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 188,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 99
+        },
+        "fcp": 185.072,
+        "tbt": 0,
+        "tasks": {
+          "count": 524,
+          "long": 1,
+          "longMs": 99.459
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 14.589999977033585,
+              "end": 19.034999946597964
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 15.239999978803098,
+              "end": 19.74099996732548
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.411999949719757,
+              "end": 20.178999984636903
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.457999950740486,
+              "end": 20.23699996061623
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.31799995386973,
+              "end": 18.797999946400523
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.49899997189641,
+              "end": 37.696999963372946
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 16.06499997433275,
+              "end": 38.2489999756217
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 16.11099997535348,
+              "end": 39.44500000216067
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 16.139999963343143,
+              "end": 40.65699997590855
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 16.16299996385351,
+              "end": 41.486999951303005
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 16.183999949134886,
+              "end": 42.58099995786324
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 16.21299999533221,
+              "end": 43.227999994996935
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 14.66200000140816,
+              "end": 19.161999982316047
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 16.240999975707382,
+              "end": 44.44999998668209
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 16.26499998383224,
+              "end": 44.571999984327704
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 17.038999998476356,
+              "end": 47.64199996134266
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 17.074999981559813,
+              "end": 47.866999986581504
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 17.339999962132424,
+              "end": 48.16199996275827
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 17.368999950122088,
+              "end": 48.21300000185147
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 17.39399996586144,
+              "end": 48.343999951612204
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 2.072000002954155
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 19522,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 184,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 96
+        },
+        "fcp": 181.383,
+        "tbt": 0,
+        "tasks": {
+          "count": 528,
+          "long": 1,
+          "longMs": 96.398
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 14.194999996107072,
+              "end": 18.03400000790134
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 14.319000008981675,
+              "end": 18.78799998667091
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.084000013303012,
+              "end": 19.075000018347055
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.130000014323741,
+              "end": 19.26400000229478
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.280000013764948,
+              "end": 17.80600001802668
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.416999987792224,
+              "end": 37.0699999621138
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 15.499999979510903,
+              "end": 37.12900000391528
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 15.553999983239919,
+              "end": 38.64899999462068
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 15.591999981552362,
+              "end": 39.520999998785555
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 15.622999984771013,
+              "end": 40.206999983638525
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 15.65600000321865,
+              "end": 41.169999982230365
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 16.32300001801923,
+              "end": 42.33699996257201
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 14.251999964471906,
+              "end": 18.234999966807663
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 16.348999983165413,
+              "end": 43.04199997568503
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 16.377999971155077,
+              "end": 43.19799999939278
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 16.407999966759235,
+              "end": 46.01599997840822
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.444000008050352,
+              "end": 46.15800001192838
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 16.933000006247312,
+              "end": 46.31599999265745
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 16.88000001013279,
+              "end": 46.4780000038445
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.906999982893467,
+              "end": 46.65400000521913
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 1.9079999765381217
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 19032,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 192,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 0,
+          "longTaskMs": 0
+        },
+        "fcp": 191.242,
+        "tbt": 0,
+        "tasks": {
+          "count": 526,
+          "long": 1,
+          "longMs": 113.664
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 17.307000001892447,
+              "end": 22.477000020444393
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 18.05500005139038,
+              "end": 23.003000009339303
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 18.00600002752617,
+              "end": 23.652000003494322
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 18.090000026859343,
+              "end": 23.773000051733106
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 16.487000044435263,
+              "end": 20.98400000249967
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 18.694000027608126,
+              "end": 40.04800005350262
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 18.72600003844127,
+              "end": 42.42900002282113
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 18.83300003828481,
+              "end": 43.87900000438094
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 18.865000049117953,
+              "end": 44.8780000442639
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 17.95700000366196,
+              "end": 22.63900003163144
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 19.64900002349168,
+              "end": 46.609000011812896
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 19.91600001929328,
+              "end": 46.8510000500828
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 20.127000054344535,
+              "end": 50.49500003224239
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 20.1620000298135,
+              "end": 50.5440000561066
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 20.611000014469028,
+              "end": 50.8220000192523
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 20.576000039000064,
+              "end": 50.76700000790879
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 20.665000018198043,
+              "end": 51.36900005163625
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 20.688000018708408,
+              "end": 51.81000003358349
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 20.19700000528246,
+              "end": 52.24400002043694
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 20.641000010073185,
+              "end": 52.32100002467632
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 1.6560000367462635
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 19183,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 184,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 98
+        },
+        "fcp": 183.726,
+        "tbt": 0,
+        "tasks": {
+          "count": 517,
+          "long": 1,
+          "longMs": 98.702
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 15.123999968636781,
+              "end": 19.42799997050315
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 15.225999988615513,
+              "end": 19.724999961908907
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 15.83099999697879,
+              "end": 19.854000012855977
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 15.887999965343624,
+              "end": 20.0549999717623
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 14.094999991357327,
+              "end": 18.487999972421676
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 15.934999973978847,
+              "end": 39.54600001452491
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 15.97899995977059,
+              "end": 39.75399996852502
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 16.03100000647828,
+              "end": 41.329999978188425
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 16.89899998018518,
+              "end": 42.913999990560114
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 16.93199999863282,
+              "end": 43.69799996493384
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 17.03399996040389,
+              "end": 44.510999985504895
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 15.177999972365797,
+              "end": 19.23400000669062
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 17.8829999640584,
+              "end": 45.35899998154491
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 17.91699999012053,
+              "end": 45.72100000223145
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 17.95399998081848,
+              "end": 48.84599999058992
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 17.986999999266118,
+              "end": 48.88999997638166
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 18.02199997473508,
+              "end": 49.312999995891005
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 18.046999990474433,
+              "end": 49.266999994870275
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 18.778999976348132,
+              "end": 49.211999983526766
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 18.072000006213784,
+              "end": 49.61899999761954
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 2.150000014808029
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 18665,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 192,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 101
+        },
+        "fcp": 190.311,
+        "tbt": 0,
+        "tasks": {
+          "count": 517,
+          "long": 1,
+          "longMs": 101.882
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 17.311999981757253,
+              "end": 21.326999994926155
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 18.013999972026795,
+              "end": 21.78099995944649
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 18.066999968141317,
+              "end": 22.142999980133027
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 18.10099999420345,
+              "end": 22.19999994849786
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 16.604999953415245,
+              "end": 20.997999992687255
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 18.155999947339296,
+              "end": 41.32499999832362
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 18.127999966964126,
+              "end": 41.36799997650087
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 18.794999981764704,
+              "end": 42.947999958414584
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 18.823999969754368,
+              "end": 44.1869999631308
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 18.84899998549372,
+              "end": 45.10699998354539
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 18.880999996326864,
+              "end": 45.885999978054315
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 18.906999961473048,
+              "end": 47.20199998700991
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 17.38499995553866,
+              "end": 22.028999985195696
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 18.933999992441386,
+              "end": 48.072999983560294
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 19.507999997586012,
+              "end": 48.89299999922514
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 19.532999955117702,
+              "end": 49.11799996625632
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 19.566999981179833,
+              "end": 49.69600000185892
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 19.595999969169497,
+              "end": 52.14299994986504
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 19.615999946836382,
+              "end": 52.26199998287484
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 19.638999947346747,
+              "end": 52.407999988645315
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 2.791999955661595
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 18770,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 176,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 93
+        },
+        "fcp": 174.148,
+        "tbt": 0,
+        "tasks": {
+          "count": 527,
+          "long": 1,
+          "longMs": 93.85
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 12.660000007599592,
+              "end": 15.93599998159334
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 13.900999969337136,
+              "end": 16.819999960716814
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 13.970999978482723,
+              "end": 16.96599996648729
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 14.017999987117946,
+              "end": 17.24699995247647
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 12.17000000178814,
+              "end": 16.17600000463426
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 14.632000005804002,
+              "end": 36.03099996689707
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 14.671999961137772,
+              "end": 36.632000003010035
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 14.716000005137175,
+              "end": 37.591999978758395
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 14.742999977897853,
+              "end": 38.23899995768443
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 14.77299997350201,
+              "end": 38.85199996875599
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 14.797999989241362,
+              "end": 39.46100000757724
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 15.459999965969473,
+              "end": 40.65099998842925
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 15.497999964281917,
+              "end": 41.375999979209155
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 13.467999990098178,
+              "end": 16.47400000365451
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 15.532999997958541,
+              "end": 42.38399997120723
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 15.565999958198518,
+              "end": 42.4749999656342
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.243999998550862,
+              "end": 43.53299998911098
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 16.29299996420741,
+              "end": 43.68199995951727
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.32399996742606,
+              "end": 46.02099995827302
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 16.352000006008893,
+              "end": 45.968999969772995
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 1.8890000064857304
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 19057,
+          "file": "out/trace-shop-subject.json"
+        }
+      },
+      {
+        "host": "shop",
+        "cpu": 4,
+        "subject": {
+          "src": "http://localhost:4100/noop.js",
+          "position": "head-sync"
+        },
+        "title": "Northwind Goods — Everyday objects, made well",
+        "vitals": {
+          "lcp": 184,
+          "lcpElement": "IMG[src=http://localhost:4100/img/hero.jpg]",
+          "cls": 0,
+          "clsShifts": [],
+          "longTasks": 1,
+          "longTaskMs": 96
+        },
+        "fcp": 180.327,
+        "tbt": 0,
+        "tasks": {
+          "count": 524,
+          "long": 1,
+          "longMs": 96.339
+        },
+        "network": {
+          "requests": [
+            {
+              "url": "http://localhost:4100/styles.css",
+              "origin": "http://localhost:4100",
+              "type": "Stylesheet",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/css",
+              "bytes": 5207,
+              "failed": false,
+              "start": 13.81599996238947,
+              "end": 17.43399997940287
+            },
+            {
+              "url": "http://localhost:4100/img/hero.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 240109,
+              "failed": false,
+              "start": 14.398999977856874,
+              "end": 18.25899997493252
+            },
+            {
+              "url": "http://localhost:4100/img/product-1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 43648,
+              "failed": false,
+              "start": 14.824000012595206,
+              "end": 18.466999987140298
+            },
+            {
+              "url": "http://localhost:4100/img/product-2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20393,
+              "failed": false,
+              "start": 14.863999967928976,
+              "end": 18.505999993067235
+            },
+            {
+              "url": "http://localhost:4100/fonts/inter.woff2",
+              "origin": "http://localhost:4100",
+              "type": "Font",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "font/woff2",
+              "bytes": 48537,
+              "failed": false,
+              "start": 13.242000015452504,
+              "end": 17.671999987214804
+            },
+            {
+              "url": "http://localhost:4100/img/product-3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14190,
+              "failed": false,
+              "start": 14.896999986376613,
+              "end": 36.51000000536442
+            },
+            {
+              "url": "http://localhost:4100/img/product-4.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 16296,
+              "failed": false,
+              "start": 14.924999966751784,
+              "end": 36.72500001266599
+            },
+            {
+              "url": "http://localhost:4100/img/product-5.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 5713,
+              "failed": false,
+              "start": 15.366000006906688,
+              "end": 38.148999970871955
+            },
+            {
+              "url": "http://localhost:4100/img/product-6.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 14323,
+              "failed": false,
+              "start": 15.393999987281859,
+              "end": 39.08299998147413
+            },
+            {
+              "url": "http://localhost:4100/img/product-7.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 19498,
+              "failed": false,
+              "start": 15.41900000302121,
+              "end": 39.97799998614937
+            },
+            {
+              "url": "http://localhost:4100/img/product-8.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 20583,
+              "failed": false,
+              "start": 15.443999960552901,
+              "end": 41.17799998493865
+            },
+            {
+              "url": "http://localhost:4100/img/product-9.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 18483,
+              "failed": false,
+              "start": 15.894000011030585,
+              "end": 41.899000003468245
+            },
+            {
+              "url": "http://localhost:4100/img/product-10.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 24785,
+              "failed": false,
+              "start": 15.920999983791262,
+              "end": 42.8659999743104
+            },
+            {
+              "url": "http://localhost:4100/img/product-11.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 12104,
+              "failed": false,
+              "start": 15.951999987009913,
+              "end": 43.54699997929856
+            },
+            {
+              "url": "http://localhost:4100/img/product-12.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 13260,
+              "failed": false,
+              "start": 16.32299995981157,
+              "end": 44.273999985307455
+            },
+            {
+              "url": "http://localhost:4100/noop.js",
+              "origin": "http://localhost:4100",
+              "type": "Script",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "text/javascript",
+              "bytes": 206,
+              "failed": false,
+              "start": 14.344999974127859,
+              "end": 18.03699997253716
+            },
+            {
+              "url": "http://localhost:4100/img/promo.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 145177,
+              "failed": false,
+              "start": 16.353000013623387,
+              "end": 45.23300001164898
+            },
+            {
+              "url": "http://localhost:4100/img/look1.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 80569,
+              "failed": false,
+              "start": 16.376999963540584,
+              "end": 45.90600001392886
+            },
+            {
+              "url": "http://localhost:4100/img/look2.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 105327,
+              "failed": false,
+              "start": 16.407999966759235,
+              "end": 46.43499996745959
+            },
+            {
+              "url": "http://localhost:4100/img/look3.jpg",
+              "origin": "http://localhost:4100",
+              "type": "Image",
+              "initiator": "parser",
+              "initiatorUrl": "http://localhost:4100/",
+              "status": 200,
+              "mimeType": "image/jpeg",
+              "bytes": 54753,
+              "failed": false,
+              "start": 16.43399999011308,
+              "end": 49.13100000703707
+            },
+            {
+              "url": "http://localhost:4100/",
+              "origin": "http://localhost:4100",
+              "type": "Document",
+              "initiator": "other",
+              "initiatorUrl": null,
+              "status": 200,
+              "mimeType": "text/html",
+              "bytes": 9121,
+              "failed": false,
+              "start": 0,
+              "end": 1.7060000100173056
+            }
+          ],
+          "totals": {
+            "requests": 21,
+            "bytes": 912282
+          },
+          "origins": [
+            {
+              "origin": "http://localhost:4100",
+              "requests": 21,
+              "bytes": 912282
+            }
+          ]
+        },
+        "trace": {
+          "events": 19320,
+          "file": "out/trace-shop-subject.json"
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "metrics": [
+      {
+        "metric": "LCP",
+        "baseline": {
+          "median": 188,
+          "p25": 168,
+          "p75": 196,
+          "min": 168,
+          "max": 200,
+          "spread": 28
+        },
+        "subject": {
+          "median": 184,
+          "p25": 184,
+          "p75": 192,
+          "min": 176,
+          "max": 192,
+          "spread": 8
+        },
+        "delta": -4,
+        "noise": 28,
+        "withinNoise": true
+      },
+      {
+        "metric": "CLS",
+        "baseline": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "spread": 0
+        },
+        "subject": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "spread": 0
+        },
+        "delta": 0,
+        "noise": 0,
+        "withinNoise": true
+      },
+      {
+        "metric": "FCP",
+        "baseline": {
+          "median": 184.331,
+          "p25": 167.455,
+          "p75": 194.984,
+          "min": 165.977,
+          "max": 199.92,
+          "spread": 27.528999999999996
+        },
+        "subject": {
+          "median": 183.726,
+          "p25": 180.327,
+          "p75": 190.311,
+          "min": 174.148,
+          "max": 191.242,
+          "spread": 9.984000000000009
+        },
+        "delta": -0.6049999999999898,
+        "noise": 27.528999999999996,
+        "withinNoise": true
+      },
+      {
+        "metric": "TBT",
+        "baseline": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "spread": 0
+        },
+        "subject": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "min": 0,
+          "max": 0,
+          "spread": 0
+        },
+        "delta": 0,
+        "noise": 0,
+        "withinNoise": true
+      },
+      {
+        "metric": "Long tasks",
+        "baseline": {
+          "median": 1,
+          "p25": 1,
+          "p75": 1,
+          "min": 1,
+          "max": 1,
+          "spread": 0
+        },
+        "subject": {
+          "median": 1,
+          "p25": 1,
+          "p75": 1,
+          "min": 1,
+          "max": 1,
+          "spread": 0
+        },
+        "delta": 0,
+        "noise": 0,
+        "withinNoise": true
+      },
+      {
+        "metric": "Requests",
+        "baseline": {
+          "median": 20,
+          "p25": 20,
+          "p75": 20,
+          "min": 20,
+          "max": 20,
+          "spread": 0
+        },
+        "subject": {
+          "median": 21,
+          "p25": 21,
+          "p75": 21,
+          "min": 21,
+          "max": 21,
+          "spread": 0
+        },
+        "delta": 1,
+        "noise": 0,
+        "withinNoise": false
+      },
+      {
+        "metric": "Bytes",
+        "baseline": {
+          "median": 912023,
+          "p25": 912023,
+          "p75": 912023,
+          "min": 912023,
+          "max": 912023,
+          "spread": 0
+        },
+        "subject": {
+          "median": 912282,
+          "p25": 912282,
+          "p75": 912282,
+          "min": 912282,
+          "max": 912282,
+          "spread": 0
+        },
+        "delta": 259,
+        "noise": 0,
+        "withinNoise": false
+      }
+    ],
+    "origins": [
+      {
+        "origin": "http://localhost:4100",
+        "baseline": {
+          "requests": 20,
+          "bytes": 912023
+        },
+        "subject": {
+          "requests": 21,
+          "bytes": 912282
+        }
+      }
+    ],
+    "runs": 7
+  }
+}

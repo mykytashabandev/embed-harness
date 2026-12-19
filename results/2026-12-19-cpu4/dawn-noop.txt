@@ -1,0 +1,24 @@
+Fixture     dawn
+Subject     http://localhost:4100/noop.js  (head-sync)
+Runs        7 pairs, alternating, after 1 warm-up load, CPU 4x slower
+
+Metric       Baseline                  Subject                   Delta       Noise
+LCP          136 ms (p75 140 ms)       140 ms (p75 140 ms)       ~ +4 ms     ±16 ms
+CLS          0.000 (p75 0.000)         0.000 (p75 0.000)         ~ +0.000    ±0.000
+FCP          135 ms (p75 137 ms)       136 ms (p75 140 ms)       ~ +1 ms     ±17 ms
+TBT          0 ms (p75 0 ms)           0 ms (p75 0 ms)           ~ +0 ms     ±0 ms
+Long tasks   0 (p75 0)                 0 (p75 1)                 ~ +0        ±1
+Requests     24 (p75 24)               25 (p75 25)                 +1        ±0
+Bytes        456.6 kB (p75 456.6 kB)   456.8 kB (p75 456.8 kB)     +0.3 kB   ±0.0 kB
+
+~ LCP delta +4 ms is within run-to-run spread (±16 ms)
+~ CLS delta +0.000 is within run-to-run spread (±0.000)
+~ FCP delta +1 ms is within run-to-run spread (±17 ms)
+~ TBT delta +0 ms is within run-to-run spread (±0 ms)
+~ Long tasks delta +0 is within run-to-run spread (±1)
+
+Origin                  Baseline            Subject
+http://localhost:4100    24 req  456.6 kB    25 req  456.8 kB
+
+Results     out/runs-dawn-script-head-sync-cpu4.json
+Traces      last load only: out/trace-dawn-baseline.json, out/trace-dawn-subject.json

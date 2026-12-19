@@ -1,0 +1,22 @@
+Fixture     dawn
+Subject     sentry: https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js  (head-sync)
+Runs        7 pairs, alternating, after 1 warm-up load, CPU 4x slower
+
+Metric       Baseline                  Subject                   Delta        Noise
+LCP          140 ms (p75 144 ms)       244 ms (p75 252 ms)         +104 ms    ±32 ms
+CLS          0.000 (p75 0.000)         0.000 (p75 0.000)         ~ +0.000     ±0.000
+FCP          137 ms (p75 140 ms)       241 ms (p75 249 ms)         +104 ms    ±30 ms
+TBT          0 ms (p75 0 ms)           40 ms (p75 52 ms)           +40 ms     ±13 ms
+Long tasks   0 (p75 1)                 2 (p75 2)                   +2         ±1
+Requests     24 (p75 24)               26 (p75 26)                 +2         ±0
+Bytes        456.6 kB (p75 456.6 kB)   512.5 kB (p75 512.5 kB)     +55.9 kB   ±0.0 kB
+
+~ CLS delta +0.000 is within run-to-run spread (±0.000)
+
+Origin                           Baseline            Subject
+http://localhost:4100             24 req  456.6 kB    24 req  456.8 kB
+https://browser.sentry-cdn.com   -                     1 req  55.7 kB
+https://o0.ingest.sentry.io      -                     1 req  0.0 kB
+
+Results     out/runs-dawn-sentry-head-sync-cpu4.json
+Traces      last load only: out/trace-dawn-baseline.json, out/trace-dawn-subject.json
