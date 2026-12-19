@@ -65,4 +65,17 @@ describe('injectScript', () => {
     expect(() => injectScript('<p>no head</p>', { src: SRC, position: 'head-sync' })).toThrow();
     expect(() => injectScript('<p>no body</p>', { src: SRC, position: 'body-end' })).toThrow();
   });
+
+  test('a snippet is inserted verbatim at the position marker', () => {
+    const snippet = '<script async src="https://x.test/a.js"></script><div id="w"></div>';
+    const out = injectScript(html, {
+      src: 'https://x.test/a.js',
+      position: 'body-end',
+      html: snippet,
+    });
+    expect(out).toContain(snippet);
+    expect(out.indexOf(snippet)).toBeGreaterThan(out.indexOf('<main>'));
+    expect(out.indexOf(snippet)).toBeLessThan(out.indexOf('</body>'));
+    expect(out.match(/<script/g)).toHaveLength(1);
+  });
 });

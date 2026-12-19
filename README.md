@@ -40,12 +40,30 @@ Requires [Bun](https://bun.sh). First install downloads Chromium (~150 MB).
 bun install
 bun run measure --host shop
 bun run measure --host shop --script https://js.stripe.com/v3/ --position head-async --runs 7
+bun run measure --host dawn --subject sentry --runs 7 --cpu 4
 bun test
-bun src/cli.ts serve --host shop [--script <url>]   # keep the fixture up for Lighthouse
+bun src/cli.ts serve --host shop [--script <url> | --subject <name>]   # keep the fixture up for Lighthouse
 ```
+
+- `--script <url>` injects one `<script src>` at `--position` (`head-sync`, `head-async`, `body-end`).
+- `--subject <name>` injects a vendor install snippet from [`src/subjects.ts`](src/subjects.ts) at the position its docs recommend (override with `--position`).
+- `--cpu <n>` slows the CPU n times via CDP `Emulation.setCPUThrottlingRate`. Lighthouse's mobile preset uses 4. Without it, a fast laptop reports TBT 0 for most subjects.
+
+## Subjects
+
+Install snippets as each vendor documents them, with public test keys only, so anyone can rerun the numbers without an account.
+
+| Name        | What loads                                                       | Key                                     | Position  |
+| ----------- | ---------------------------------------------------------------- | --------------------------------------- | --------- |
+| `stripe`    | `js.stripe.com/v3/` + `Stripe(pk)`                               | sample key from Stripe's docs           | head-sync |
+| `sentry`    | CDN `bundle.tracing.min.js` 11.28.0 + `Sentry.init` with tracing | placeholder DSN                         | head-sync |
+| `recaptcha` | `recaptcha/api.js` + v2 checkbox                                 | Google's documented test site key       | body-end  |
+| `turnstile` | `turnstile/v0/api.js` + widget                                   | Cloudflare's documented always-pass key | body-end  |
+| `youtube`   | the YouTube "Embed" iframe as generated                          | none                                    | body-end  |
 
 ## Fixtures
 
 Host pages live in `fixtures/<name>/` and are served from `http://localhost:4100/`.
 
 - `shop`: a small storefront, ~900 KB. Hero image as the LCP element, 12 product cards, lookbook, newsletter form, self-hosted Inter. No lazy loading, so every run transfers the same bytes.
+- `dawn`: a storefront modelled on the structure and loading pattern of a Shopify Dawn-theme homepage: announcement bar, sticky header with custom elements, image banner with `srcset` and `fetchpriority="high"`, featured collection of 8 cards with hover images, image-with-text, collage, multicolumn, newsletter, footer. Seven deferred component scripts, critical CSS inline plus four stylesheets, below-the-fold images `loading="lazy"`. ~460 KB. Written for this repo, not Dawn source; Shopify's own storefront scripts are not included.

@@ -18,13 +18,16 @@ const SETTLE_MS = 1000;
 const GOTO_TIMEOUT_MS = 15000;
 
 export interface Subject {
-  src: string;
+  src: string; // the main script URL; for a preset, the one its snippet loads
   position: Position;
+  name?: string; // preset name from src/subjects.ts
+  html?: string; // preset install snippet, injected verbatim instead of <script src>
 }
 
 // One page load. JSON-serialisable: 1.6 commits these.
 export interface Measurement {
   host: string;
+  cpu: number; // CPU slowdown factor applied via CDP; 1 = none
   subject: Subject | null;
   title: string;
   vitals: Vitals;
@@ -43,8 +46,10 @@ export interface Measurement {
 export const measureOnce = async (opts: {
   host: string;
   subject?: Subject | null;
+  cpu?: number;
 }): Promise<Measurement> => {
   const subject = opts.subject ?? null;
+  const cpu = opts.cpu ?? 1;
   const traceFile = `out/trace-${opts.host}-${subject ? 'subject' : 'baseline'}.json`;
   const transformHtml = subject ? (html: string) => injectScript(html, subject) : undefined;
 
@@ -52,6 +57,11 @@ export const measureOnce = async (opts: {
   const browser = await launchBrowser();
   try {
     const page = await browser.newPage();
+    // Lighthouse's mobile preset slows the CPU 4x; without it a fast laptop hides main-thread cost.
+    if (cpu > 1) {
+      const cdp = await page.createCDPSession();
+      await cdp.send('Emulation.setCPUThrottlingRate', { rate: cpu });
+    }
     await page.evaluateOnNewDocument(installObservers);
     const recorder = createRecorder();
     await attachRecorder(page, recorder);
@@ -72,6 +82,7 @@ export const measureOnce = async (opts: {
 
     return {
       host: opts.host,
+      cpu,
       subject,
       title,
       vitals,

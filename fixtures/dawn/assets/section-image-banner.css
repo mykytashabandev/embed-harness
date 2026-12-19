@@ -1,0 +1,14 @@
+.banner { display: flex; position: relative; flex-direction: column; }
+.banner__box { text-align: center; }
+@media only screen and (max-width: 749px) { .banner--content-align-mobile-center .banner__box { text-align: center; } }
+@media only screen and (min-width: 750px) { .banner--content-align-center .banner__box { text-align: center; } .banner--desktop-transparent .banner__box { background: transparent; max-width: 89rem; border: none; border-radius: 0; box-shadow: none; } .banner--desktop-transparent .banner__heading, .banner--desktop-transparent .banner__text { color: #fff; } }
+.banner--large:not(.banner--mobile-bottom):not(.banner--adapt) .banner__content { min-height: 39rem; }
+@media screen and (min-width: 750px) { .banner--large:not(.banner--adapt) { min-height: 72rem; } }
+.banner__media { height: 100%; position: absolute; left: 0; top: 0; width: 100%; }
+.banner__media::after { content: ''; position: absolute; top: 0; background: #000; opacity: 0.3; z-index: 1; width: 100%; height: 100%; }
+.banner__content { padding: 0; display: flex; position: relative; width: 100%; align-items: center; justify-content: center; z-index: 2; }
+@media screen and (min-width: 750px) { .banner__content { padding: 5rem; } .banner__content--middle-center { align-items: center; justify-content: center; } }
+.banner__box { padding: 4rem 3.5rem; position: relative; height: fit-content; align-items: center; text-align: center; width: 100%; word-wrap: break-word; z-index: 1; }
+.banner__box > * + .banner__text { margin-top: 1.5rem; }
+.banner__heading { margin-bottom: 0; }
+.banner__buttons { display: inline-flex; flex-wrap: wrap; gap: 1rem; max-width: 45rem; word-break: break-word; margin-top: 2rem; }

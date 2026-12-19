@@ -130,20 +130,21 @@ export const repeat = async (opts: {
   host: string;
   subject: Subject;
   runs: number;
+  cpu?: number;
   onLoad?: (label: LoadLabel, index: number, m: Measurement) => void;
 }): Promise<Series> => {
-  const { host, subject, runs, onLoad } = opts;
+  const { host, subject, runs, cpu, onLoad } = opts;
   const series: Series = { baseline: [], subject: [] };
 
-  const warmup = await measureOnce({ host });
+  const warmup = await measureOnce({ host, cpu });
   onLoad?.('warmup', 0, warmup);
 
   for (let i = 1; i <= runs; i++) {
-    const b = await measureOnce({ host });
+    const b = await measureOnce({ host, cpu });
     series.baseline.push(b);
     onLoad?.('baseline', i, b);
 
-    const s = await measureOnce({ host, subject });
+    const s = await measureOnce({ host, subject, cpu });
     series.subject.push(s);
     onLoad?.('subject', i, s);
   }

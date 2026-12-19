@@ -22,6 +22,7 @@ const load = (
   const origins = o.origins ?? [SHOP];
   return {
     host: 'shop',
+    cpu: 1,
     subject: null,
     title: 'Shop',
     vitals: {

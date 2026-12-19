@@ -12,9 +12,11 @@ const escapeAttr = (value: string): string =>
 const createScript = (src: string, async: boolean): string =>
   `<script ${async ? 'async ' : ''}src="${escapeAttr(src)}"></script>`;
 
+// `html` (a vendor install snippet from src/subjects.ts) is inserted verbatim; its own tags carry
+// async/defer. Without it, a single <script src> is built from `src` and the position.
 export const injectScript = (
   html: string,
-  subject: { src: string; position: Position },
+  subject: { src: string; position: Position; html?: string },
 ): string => {
   const { marker, async, last } = PLACEMENT[subject.position];
   const matches = [...html.matchAll(new RegExp(marker, 'gi'))];
@@ -22,5 +24,6 @@ export const injectScript = (
   if (index === undefined) {
     throw new Error(`injectScript: no ${marker} for position ${subject.position}`);
   }
-  return html.slice(0, index) + createScript(subject.src, async) + html.slice(index);
+  const tag = subject.html ?? createScript(subject.src, async);
+  return html.slice(0, index) + tag + html.slice(index);
 };

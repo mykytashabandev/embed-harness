@@ -1,3 +1,6 @@
 node_modules
 bun.lock
 fixtures/**/*.min.*
+# Measured as committed; reformatting changes the bytes in results/.
+fixtures/dawn/
+results/**/*.json
